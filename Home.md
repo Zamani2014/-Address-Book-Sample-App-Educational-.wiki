@@ -5,35 +5,32 @@ Address Book Sample Application
 Educational 
 
 ### Project Description
-A software engineering project to learning OOA & OOD. The original project in the Java platform has developed and I moved it to the .NET platform.
-Please Note: The Project is under COMPLETION !
+A software engineering project to learning OOA, OOD and OOP. The original project in the Java platform has developed and I moved it to the .NET platform.
 
 ### Documentation
 OOA & OOD Documentation :
+[Original Project Page](http://www.cs.gordon.edu/courses/cs211/AddressBookExample/)
 
-http://www.cs.gordon.edu/courses/cs211/AddressBookExample/
 Also you can download PDF version :
+[PDF Version](https://github.com/Zamani2014/-Address-Book-Sample-App-Educational-/blob/master/docs/Home_Address-Book-Example.pdf)
 
-Address-Book-Example.pdf
 Or download offline version :
+[Offline Version](https://github.com/Zamani2014/-Address-Book-Sample-App-Educational-/blob/master/docs/Home_addressbookexample.tar)
 
-addressbookexample.tar
 Complete Javadoc Documentation :
+[Javadoc Documentation](http://www.cs.gordon.edu/courses/cs211/AddressBookExample/Javadoc/index.html)
 
-http://www.cs.gordon.edu/courses/cs211/AddressBookExample/Javadoc/index.html
-
-
-Visit My Official Website :http://www.AliZamani.net/
+Visit My Official Website: [www.AliZamani.net](http://www.AliZamani.net/)
 
 Project Specification
 Java Platform Version :
 
-MVC & Observer Patterns;
-Java
-Swing & AWT
-JavaDoc
-Filing System (FS)
-GUI.png
+1. MVC & Observer Patterns;
+1. Java
+1. Swing & AWT
+1. JavaDoc
+1. Filing System (FS)
+![](https://github.com/Zamani2014/-Address-Book-Sample-App-Educational-/blob/master/docs/Home_GUI.png)
 ---------------------------------------------------------------
 .NET Platform Version:
 
@@ -41,6 +38,6 @@ MVC & Observer Patterns;
 Windows Forms Application
 
 to learn how to implement MVC Pattern with Windows Form Applications you can read below article :
-http://www.codeproject.com/Articles/383153/The-Model-View-Controller-MVC-Pattern-with-Csharp
+[The-Model-View-Controller-MVC-Pattern-with-Csharp](http://www.codeproject.com/Articles/383153/The-Model-View-Controller-MVC-Pattern-with-Csharp)
 
 Thank you !
